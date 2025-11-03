@@ -18,12 +18,12 @@
                 $Cards = [];
                 $numberOfCards = 52;
                 for($i=1; $i <= $numberOfCards; $i++){
-                    echo array_push($Cards);
+                    array_push($Cards, $i);
                 };
                 shuffle($Cards);
             }
         }
-        $num = new Game();
-        $num ->start();
-        echo $num ->cardDistribute();
+        $game = new Game();
+        $game ->start();
+        $game ->cardDistribute();
 ?>
